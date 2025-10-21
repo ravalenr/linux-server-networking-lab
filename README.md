@@ -92,7 +92,7 @@ linux-server-networking-lab/
 
 ---
 
-## 🔧 Key Implementations
+## Key Implementations
 
 ### 1. **Virtual Network Setup & Connectivity**
 
